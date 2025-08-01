@@ -1,0 +1,78 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  font-family: "Roboto", sans-serif;
+}
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+nav {
+  background-color: rgb(39, 169, 195);
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+.container {
+  margin: auto;
+  background-color: #0bc25b;
+  width: 80%;
+  min-height: 100vh;
+  padding: 4vmax 8vmax;
+  box-sizing: border-box;
+}
+
+.container > form {
+  display: flex;
+  flex-direction: column;
+}
+
+.container > h1 {
+  text-align: center;
+  margin: 30px;
+  font-size: 2.5rem;
+}
+
+input,
+textarea,
+button {
+  padding: 15px;
+  border: 1px solid rgb(173, 26, 26);
+  border-radius: 5px;
+  margin: 10px 0;
+  font-size: 1.5rem;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background-color: #16141b;
+  color: white;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+.task > div {
+  width: 100%;
+}
+.task > span {
+  color: rgba(156, 149, 149, 0.347);
+}
+.task > button {
+  border-radius: 100%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.6rem;
+  background-color: crimson;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.task > button:hover {
+  background-color: red;
+}
