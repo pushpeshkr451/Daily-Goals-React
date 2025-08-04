@@ -1,3 +1,4 @@
+This is a fully functional react app where user can add or delete any task at which it required.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
